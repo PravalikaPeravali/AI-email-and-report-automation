@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Environment secrets
+.env
+
+# Generated reports & charts (optional, ignore generated outputs)
+charts/*.png
+reports/*.pdf
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store

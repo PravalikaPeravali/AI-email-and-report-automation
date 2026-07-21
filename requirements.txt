@@ -1,0 +1,10 @@
+pandas
+matplotlib
+seaborn
+google-generativeai
+reportlab
+schedule
+streamlit
+openpyxl
+Pillow
+python-dotenv
